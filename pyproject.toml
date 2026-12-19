@@ -1,0 +1,28 @@
+# Tooling configuration only — dependencies live in requirements.txt.
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["nirvaan", "tests"]
+extend-exclude = ["notebooks", ".tmp", ".shogo", ".git"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["nirvaan"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_ignores = true
+warn_redundant_casts = true
+ignore_missing_imports = true
+files = ["nirvaan"]
+
+[tool.coverage.run]
+source = ["nirvaan"]

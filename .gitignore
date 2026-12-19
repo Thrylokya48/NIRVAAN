@@ -1,0 +1,49 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.deps-installed
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---- SQLite databases (generated locally) ----
+db/*.db
+db/*.db-journal
+db/*.db-wal
+db/*.db-shm
+*.sqlite3
+
+# ---- Data: regenerable / too large for git ----
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# ---- Generated outputs ----
+output/figures/*
+output/reports/*
+!output/figures/.gitkeep
+!output/reports/.gitkeep
+
+# ---- Scratch ----
+.tmp/
+*.log
+.shogo/
+.tech-stack
+
+# ---- OS / editors ----
+.DS_Store
+.idea/
+.vscode/
